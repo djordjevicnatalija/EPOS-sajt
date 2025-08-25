@@ -1,0 +1,51 @@
+@keyframes chefA{
+    0%{
+        margin-left: 10%;
+    }
+    25%{
+        margin-bottom: 3%;
+    }
+    50%{
+        margin-left: 3%;
+    }
+    75%{
+        margin-bottom: 10%;
+    }
+    100%{
+        margin-left: 0;
+    }
+}
+@keyframes steakA{
+    0%{
+        margin-left: 10%;
+    }
+    25%{
+        margin-bottom: 3%;
+    }
+    50%{
+        margin-left: 5%;
+    }
+    75%{
+        margin-bottom: 5%;
+    }
+    100%{
+        margin-left: 0;
+    }
+}
+@keyframes pastaA{
+    0%{
+        margin-right: 10%;
+    }
+    25%{
+        margin-top: 3%;
+    }
+    50%{
+        margin-right: 5%;
+    }
+    75%{
+        margin-top: 5%;
+    }
+    100%{
+        margin-right: 0;
+    }
+}

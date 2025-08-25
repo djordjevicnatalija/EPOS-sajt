@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/style-a.css">
+    <link rel="stylesheet" href="../CSS/responsive.css">
+    <script src="../JS/burger-menu.js"></script>
+    <script src="https://kit.fontawesome.com/669abbd252.js" crossorigin="anonymous"></script>
+    <title>Sajt</title>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="logo">
+                <img src="../SLIKE/logo1.png" alt="">
+            </div>
+            <div id="nav-bar">
+                <p><a href="index-n.html"><strong>POČETNA</strong></a></p>
+                <p><a href="index1.html"><strong>O NAMA</strong></a></p>
+                <p><a href="index-d.html"><strong>JELOVNIK</strong></a></p>
+                <p><a href="index-a.html"><strong>REZERVACIJE</strong></a></p>
+                <p><a href="#"><strong>RECENZIJE</strong></a></p>
+            </div>
+            <div id="burger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+        <div id="mobile-menu">
+            <p><a href="index-n.html"><strong>POČETNA</strong></a></p><hr>
+            <p><a href="index1.html"><strong>O NAMA</strong></a></p><hr>
+            <p><a href="index-d.html"><strong>JELOVNIK</strong></a></p><hr>
+            <p><a href="index-a.html"><strong>REZERVACIJE</strong></a></p><hr>
+            <p><a href="#"><strong>RECENZIJE</strong></a></p>
+        </div>
+      </header>
+
+
+     <div class="form-container">
+    <h2>Recenzija</h2>
+    <form id="review-form" action="#" method="post">
+
+      <label for="name">Ime:</label>
+      <input type="text" id="name" name="name" placeholder="Vaše ime..." required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Vaš email..." required>
+
+      <label for="rating">Ocena:</label>
+      <select id="rating" name="rating" required>
+        <option value="" disabled selected>Izaberi ocenu</option>
+        <option value="5">5 - Odlično</option>
+        <option value="4">4 - Vrlo dobro</option>
+        <option value="3">3 - Prosečno</option>
+        <option value="2">2 - Loše</option>
+        <option value="1">1 - Užasno</option>
+      </select>
+
+      <label for="review">Vaš komentar:</label>
+      <textarea id="review" name="review" placeholder="Napišite svoje utiske..." required></textarea>
+
+      <input type="submit" value="Pošalji recenziju">
+    </form>
+  </div>
+
+
+  <div class="reviews">
+    <h2>Recenzije</h2>
+    <div class="review">
+        <p><strong>Jelena P.</strong> - ★★★★★</p>
+        <p>Hrana je bila fantastična, osoblje ljubazno i atmosfera prijatna. Vraćamo se sigurno!</p>
+    </div>
+    <div class="review">
+        <p><strong>Marko T.</strong> - ★★★★☆</p>
+        <p>Odličan restoran, ali bih voleo da imaju više vegetarijanskih opcija.</p>
+    </div>
+    <div class="review">
+        <p><strong>Sanja M.</strong> - ★★★★★</p>
+        <p>Topla preporuka! Sve je bilo savršeno.</p>
+    </div>
+
+
+    <div class="review hidden">
+        <p><strong>Ivan D.</strong> - ★★★☆☆</p>
+        <p>Hrana ukusna, ali smo dugo čekali na posluženje.</p>
+    </div>
+
+    <div class="review hidden">
+        <p><strong>Kristina S.</strong> - ★★★★★</p>
+        <p>Sve preporuke, odlična usluga, hrana baš ukusna, vredi posetiti.</p>
+    </div>
+    <div class="review hidden">
+        <p><strong>Milica N.</strong> - ★★★★★</p>
+        <p>Sve preporuke! Ambijent prelep, osoblje profesionalno.</p>
+    </div>
+    <div class="review hidden">
+        <p><strong>Nemanja S.</strong> - ★★★★☆</p>
+        <p>Porcije su velike, a cene pristupačne. Vredi probati!</p>
+    </div>
+
+    <button id="show-more-btn">Prikaži još</button>
+</div>
+
+
+
+
+  <div id="fourth">
+        <div id="list">
+            <ul>
+                <li><a href="index-n.html"><strong>POČETNA</strong></a></li>
+                <li><a href="index1.html"><strong>O NAMA</strong></a></li>
+                <li><a href="index-d.html"><strong>JELOVNIK</strong></a></li>
+                <li><a href="index-a.html"><strong>REZERVACIJE</strong></a></li>
+                <li><a href="#"><strong>RECENZIJE</strong></a></li>
+            </ul>
+        </div>
+        <div id="students">
+            <p>Natalija Đorđević 135/2024</p>
+            <p>Dina Zahović 200/2024</p>
+            <p>Ana Jakovljević 355/2024</p>
+            <img src="../SLIKE/fon1.PNG" alt="fon">
+        </div>
+    </div>
+    <div id="last">
+        <div class="contact" id="start">
+            <h2>Kontakt</h2>
+            <p><i class="fa-solid fa-location-dot"><span>Knez Mihailova 5</span></i></p>
+            <p><i class="fa-solid fa-phone"><span>(+381)65 138 4367</span></i></p>
+            <p><i class="fa-solid fa-at"><span>osteriadelrione@gmail.com</span></i></p>
+        </div>
+        <img src="../SLIKE/logo1.png" alt="photo" class="photo">
+        <div class="contact" id="end">
+            <h2>Radno vreme</h2>
+            <p>Ponedeljak-Petak: 8.00 - 22.00</p>
+            <p>Subota-Nedelja: 8.00 - 00.00</p>
+        </div>
+    </div>
+    <div id="copyright">
+        <p>&copy; 2024 Osteria del Rione, Sva prava zadržana.</p>
+    </div>
+
+
+
+<script src="../JS/dugme.js"></script>
+</body>
+</html>

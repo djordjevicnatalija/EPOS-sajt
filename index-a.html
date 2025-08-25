@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/style-a.css">
+    <link rel="stylesheet" href="../CSS/responsive.css">
+    <script src="../JS/burger-menu.js"></script>
+    <script src="https://kit.fontawesome.com/669abbd252.js" crossorigin="anonymous"></script>
+    <title>Sajt</title>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="logo">
+                <img src="../SLIKE/logo1.png" alt="">
+            </div>
+            <div id="nav-bar">
+                <p><a href="index-n.html"><strong>POČETNA</strong></a></p>
+                <p><a href="index1.html"><strong>O NAMA</strong></a></p>
+                <p><a href="index-d.html"><strong>JELOVNIK</strong></a></p>
+                <p><a href="#"><strong>REZERVACIJE</strong></a></p>
+                <p><a href="index-a2.html"><strong>RECENZIJE</strong></a></p>
+            </div>
+            <div id="burger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+        <div id="mobile-menu">
+            <p><a href="index-n.html"><strong>POČETNA</strong></a></p><hr>
+            <p><a href="index1.html"><strong>O NAMA</strong></a></p><hr>
+            <p><a href="index-d.html"><strong>JELOVNIK</strong></a></p><hr>
+            <p><a href="#"><strong>REZERVACIJE</strong></a></p><hr>
+            <p><a href="index-a2.html"><strong>RECENZIJE</strong></a></p>
+        </div>
+      </header>
+      <div class="form-container">
+    <h2>Rezervacija</h2>
+    <form action="#" method="post">
+      <label for="name">Ime i prezime:</label>
+      <input type="text" id="name" name="name" placeholder="Vaše ime..." required>
+
+      <label for="email">Email adresa:</label>
+      <input type="email" id="email" name="email" placeholder="Vaš email..." required>
+
+      <label for="phone">Broj telefona:</label>
+      <input type="tel" id="phone" name="phone" placeholder="npr. 061 234 5678" required>
+
+      <label for="date">Datum:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Vreme:</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="guests">Broj gostiju:</label>
+      <input type="number" id="guests" name="guests" min="1" max="30" placeholder="npr. 4" required>
+
+      <label for="note">Napomena (opciono):</label>
+      <textarea id="note" name="note" placeholder="Npr. Poseban sto, alergije, itd..."></textarea>
+
+      <input type="submit" value="Pošalji rezervaciju">
+    </form>
+  </div>
+  <div id="fourth">
+        <div id="list">
+            <ul>
+                <li><a href="index-n.html"><strong>POČETNA</strong></a></li>
+                <li><a href="index1.html"><strong>O NAMA</strong></a></li>
+                <li><a href="index-d.html"><strong>JELOVNIK</strong></a></li>
+                <li><a href="#"><strong>REZERVACIJE</strong></a></li>
+                <li><a href="index-a2.html"><strong>RECENZIJE</strong></a></li>
+            </ul>
+        </div>
+        <div id="students">
+            <p>Natalija Đorđević 135/2024</p>
+            <p>Dina Zahović 200/2024</p>
+            <p>Ana Jakovljević 355/2024</p>
+            <img src="../SLIKE/fon1.PNG" alt="fon">
+        </div>
+    </div>
+    <div id="last">
+        <div class="contact" id="start">
+            <h2>Kontakt</h2>
+            <p><i class="fa-solid fa-location-dot"><span>Knez Mihailova 5</span></i></p>
+            <p><i class="fa-solid fa-phone"><span>(+381)65 138 4367</span></i></p>
+            <p><i class="fa-solid fa-at"><span>osteriadelrione@gmail.com</span></i></p>
+        </div>
+        <img src="../SLIKE/logo1.png" alt="photo" class="photo">
+        <div class="contact" id="end">
+            <h2>Radno vreme</h2>
+            <p>Ponedeljak-Petak: 8.00 - 22.00</p>
+            <p>Subota-Nedelja: 8.00 - 00.00</p>
+        </div>
+    </div>
+    <div id="copyright">
+        <p>&copy; 2024 Osteria del Rione, Sva prava zadržana.</p>
+    </div>
+</body>
+</html>

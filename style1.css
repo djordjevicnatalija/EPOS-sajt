@@ -1,0 +1,43 @@
+#about-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+    padding: 3%;
+    flex-wrap: nowrap;
+}
+
+#about-gallery img {
+    width: 30%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0.1px 0.1px 8px rgba(255, 255, 255, 0.2);
+    object-fit: cover;
+}
+
+#decoration{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2%;
+}
+
+#about-text {
+    background-color: #0a131f;
+    color: white;
+    padding: 5% 10%;
+    text-align: center;
+}
+
+#about-text h1 {
+    color: #633e19;
+    font-size: 280%;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px black;
+}
+
+#about-text p {
+    font-size: 150%;
+    line-height: 1.8;
+    text-shadow: 1px 1px 2px black;
+    margin-bottom: 25px;
+}
